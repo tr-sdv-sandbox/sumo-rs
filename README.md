@@ -142,3 +142,7 @@ cargo test   # 29+ tests
 - [vm-mgr](https://github.com/sdv-playground/vm-mgr) — VM lifecycle manager with SUIT integration
 - [SOVDd](https://github.com/sdv-playground/SOVDd) — SOVD diagnostic server
 - [SUMO specs](https://github.com/tr-sdv-sandbox/sumo) — Specifications and feature mapping
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE).
